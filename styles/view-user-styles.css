@@ -1,0 +1,187 @@
+/* ====== GLOBAL ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', monospace;
+}
+
+body {
+    display: flex;
+    background: #000;
+    color: #00ff55;
+}
+
+/* ====== SIDEBAR ====== */
+.sidebar {
+    width: 230px;
+    background: #050505;
+    border-right: 1px solid #00ff55;
+    height: 100vh;
+    padding: 25px 20px;
+    position: fixed;
+    box-shadow: 0 0 15px #00ff5533;
+}
+
+.sidebar h2 {
+    font-size: 22px;
+    margin-bottom: 25px;
+    text-shadow: 0 0 10px #00ff55;
+}
+
+.sidebar nav a {
+    display: block;
+    color: #00ff55;
+    text-decoration: none;
+    padding: 12px 8px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    border: 1px solid transparent;
+    transition: 0.2s;
+}
+
+.sidebar nav a:hover {
+    border: 1px solid #00ff55;
+    text-shadow: 0 0 8px #00ff55;
+    background: rgba(0, 255, 80, 0.05);
+}
+
+.logout {
+    margin-top: 25px;
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    border: 1px solid #00ff55;
+    color: #00ff55;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.logout:hover {
+    background: #00ff55;
+    color: #000;
+    box-shadow: 0 0 15px #00ff55;
+}
+
+/* ====== MAIN CONTENT ====== */
+.content {
+    margin-left: 260px;
+    padding: 30px 40px;
+    width: calc(100% - 260px);
+}
+
+.content h3 {
+    margin-bottom: 12px;
+    margin-top: 25px;
+    text-shadow: 0 0 10px #00ff55;
+}
+
+/* ====== TABLE ====== */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+    background: rgba(0, 255, 80, 0.05);
+    border: 1px solid #00ff55;
+    box-shadow: 0 0 20px #00ff5522;
+}
+
+.table th {
+    padding: 12px;
+    background: rgba(0, 255, 80, 0.15);
+    border-bottom: 1px solid #00ff55;
+    text-align: left;
+}
+
+.table td {
+    padding: 10px;
+    border-bottom: 1px solid #00ff5533;
+}
+
+.table tr:hover {
+    background: rgba(0, 255, 80, 0.1);
+}
+
+/* ====== STOCK CARDS ====== */
+.stock-container {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stock-card {
+    background: rgba(0, 255, 80, 0.05);
+    border: 1px solid #00ff55;
+    width: 200px;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 0 15px #00ff5533;
+    transition: 0.3s;
+}
+
+.stock-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #00ff55;
+}
+
+.stock-card img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #00ff55;
+    box-shadow: 0 0 10px #00ff55;
+}
+
+.stock-card h4 {
+    margin-top: 10px;
+    font-size: 16px;
+    text-shadow: 0 0 10px #00ff55;
+}
+
+.stock-card p {
+    color: #00ff99;
+}
+
+/* ====== SCANLINES ====== */
+.scanlines {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: repeating-linear-gradient(
+        to bottom,
+        rgba(0, 255, 80, 0.05) 0px,
+        rgba(0, 255, 80, 0.05) 2px,
+        transparent 2px,
+        transparent 4px
+    );
+    pointer-events: none;
+    z-index: 10;
+}
+
+.logout-btn {
+    display: block;
+    width: 100%;
+    padding: 12px 0;
+    margin-top: 20px;
+    text-align: center;
+    background: rgba(0, 255, 80, 0.1);
+    border: 1px solid #00ff55;
+    color: #00ff55;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 8px;
+    transition: 0.3s;
+    box-shadow: 0 0 10px #00ff5555;
+}
+
+.logout-btn:hover {
+    background: #00ff55;
+    color: #000;
+    box-shadow: 0 0 20px #00ff55;
+    transform: scale(1.05);
+}
